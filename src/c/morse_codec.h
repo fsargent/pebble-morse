@@ -11,3 +11,7 @@ char morse_decode_pattern(const char *pattern);
 
 /** True if c is supported for encode (A-Z, 0-9, minimal punctuation). */
 bool morse_is_supported_char(char c);
+
+bool morse_has_prefix(const char *pattern);
+
+#define MORSE_GUIDE "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789.,?"

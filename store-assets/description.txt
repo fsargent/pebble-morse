@@ -1,0 +1,9 @@
+Learn Morse code on your Pebble. Start with a letter in the guide, copy its dots and dashes, then try it from memory.
+
+Trainer shows your attempt below the pattern. After three correct answers, the pattern disappears. Press Select for a hint before you start typing. Missed letters come back for review.
+
+Guide covers A–Z, 0–9, period, comma and question mark. Select any character to practice it.
+
+Type at your own pace. Up adds a dot, Down adds a dash and Select finishes the letter. Hold Select to undo. Live previews show what each button would produce next.
+
+Listen is an experimental decoder for watches with a microphone and compatible firmware. Match the sender’s speed and press Select to start or stop. Try a clear 600–800 Hz tone at 12 WPM. Noise and uneven timing can affect accuracy. Microphone access is optional. Audio is processed on the watch and never saved or sent anywhere.

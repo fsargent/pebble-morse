@@ -1,7 +1,7 @@
 {
   "name": "morse",
-  "author": "MakeAwesomeHappen",
-  "version": "1.0.0",
+  "author": "fsargent",
+  "version": "1.1.0",
   "keywords": ["pebble-app"],
   "private": true,
   "dependencies": {},
@@ -9,6 +9,7 @@
     "displayName": "Morse",
     "uuid": "886caac7-b603-4d5c-81a4-6398056f4161",
     "sdkVersion": "3",
+    "usesPermissions": ["WatchMicrophone"],
     "enableMultiJS": false,
     "targetPlatforms": [
       "aplite",

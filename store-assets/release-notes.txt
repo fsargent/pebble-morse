@@ -1,0 +1,1 @@
+Practice with Trainer and the interactive Morse guide. Type now previews the current letter and the next choices. Hold Select to undo. On compatible watches, try Listen to decode nearby Morse tones on-device with optional microphone access.

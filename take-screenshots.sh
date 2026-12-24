@@ -1,21 +1,42 @@
 #!/usr/bin/env bash
-# Capture one PNG per target platform using the Pebble emulator (native resolution).
-# Requires: pebble CLI, emulators installed for each platform.
+# Reproduce the store screenshots with the same button sequence on each watch.
 set -euo pipefail
-
-DIR="${1:-screenshots}"
-PLATFORMS=(aplite basalt chalk diorite emery flint gabbro)
-
-mkdir -p "$DIR"
+cd "$(dirname "$0")"
+out="${1:-store-assets/screens}"
+mkdir -p "$out"
 pebble build
 
-for platform in "${PLATFORMS[@]}"; do
-  echo "=== ${platform} ==="
-  pebble install --emulator "$platform"
-  # Let the app finish launching before capture
-  sleep 2
-  pebble screenshot --emulator "$platform" --no-open "$DIR/${platform}.png"
-  echo "  -> $DIR/${platform}.png"
-done
+click() { pebble emu-button --emulator "$platform" click "$1"; }
+capture() { pebble screenshot --no-open --emulator "$platform" "$out/${platform}_$1.png"; }
 
-echo "Done. Screenshots in $DIR/"
+for platform in gabbro chalk basalt aplite diorite emery flint; do
+  pebble install --emulator "$platform"
+  sleep 1
+  click down
+  click select
+  click up
+  click down
+  capture 1_trainer
+
+  click back
+  click down
+  click select
+  click down
+  click down
+  capture 2_guide
+
+  click back
+  click up
+  click up
+  click select
+  click up
+  click down
+  capture 3_type
+
+  if [[ "$platform" == gabbro ]]; then
+    click back
+    click up
+    click select
+    capture 4_listen
+  fi
+done

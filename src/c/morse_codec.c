@@ -56,3 +56,13 @@ char morse_decode_pattern(const char *pattern) {
   }
   return 0;
 }
+
+bool morse_has_prefix(const char *pattern) {
+  size_t len = strlen(pattern);
+  for (unsigned i = 0; i < sizeof(k_map) / sizeof(k_map[0]); i++) {
+    if (strncmp(pattern, k_map[i].pat, len) == 0) {
+      return true;
+    }
+  }
+  return false;
+}
