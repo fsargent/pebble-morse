@@ -4,8 +4,6 @@ Learn International Morse code one letter at a time, type with the watch buttons
 
 [Get Morse on the Pebble Appstore](https://apps.repebble.com/bd7e27f266ad47c6a841bcf7) · [Report a problem](https://github.com/fsargent/pebble-morse/issues) · [License](LICENSE)
 
-**Version 1.1 preview.** The store currently offers 1.0 for button input. The guide, trainer, microphone decoder and editing improvements below are in the 1.1 source build.
-
 | Trainer | Guide | Type | Listen |
 | :---: | :---: | :---: | :---: |
 | ![Copying the dot and dash for A](store-assets/screens/gabbro_1_trainer.png) | ![C selected in the guide](store-assets/screens/gabbro_2_guide.png) | ![A with R and W as the next choices](store-assets/screens/gabbro_3_type.png) | ![Listen ready at 12 words per minute](store-assets/screens/gabbro_4_listen.png) |
